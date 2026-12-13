@@ -29,7 +29,7 @@ from sklearn.neighbors import KNeighborsClassifier
 from sklearn.pipeline import Pipeline
 from sklearn.preprocessing import OneHotEncoder, StandardScaler
 
-DATA_PATH = "data/Telco-Customer-Churn.csv"
+DATA_PATH = "Telco-Customer-Churn.csv"
 SEED = 42
 N_BINS = 10
 

@@ -59,7 +59,7 @@ Writes `reliability_diagram.png` next to the script. CPU only, about 20 seconds.
 ```
 calibrate.py                        # all models, calibration, metrics, plot
 reliability_diagram.png             # output of the run above
-data/Telco-Customer-Churn.csv       # dataset (IBM sample data)
+Telco-Customer-Churn.csv            # dataset (IBM sample data)
 STUDY_NOTES.md                      # interview questions to answer about this code
 requirements.txt
 ```
